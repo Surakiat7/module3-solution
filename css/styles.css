@@ -1,0 +1,63 @@
+body {
+  font-size: 16px;
+  color: #333;
+  background-color: #fff;
+}
+
+.navbar-brand {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+#nav-list a {
+  color: #333;
+  text-align: center;
+  font-size: 1.2em;
+}
+#nav-list a:hover {
+  background: #E7E7E7;
+}
+
+#nav-list li {
+  border-bottom: 1px solid #ddd;
+}
+
+#nav-list li:last-child {
+  border-bottom: none;
+}
+
+
+.navbar-header button.navbar-toggle, .navbar-header .icon-bar {
+  border: 1px solid #61122f;
+}
+
+h1.text-center {
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+.menu-section {
+  background-color: #D3D3D3;
+  border: 2px solid #333;
+  padding: 15px;
+  margin-bottom: 30px;
+  height: 700px;
+  overflow: auto;
+  position: relative;
+}
+
+.menu-section h3 {
+  margin-top: 0;
+  font-weight: bold;
+}
+
+.menu-section p {
+  line-height: 1.6;
+}
+
+.menu-section a {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  font-weight: bold;
+}
